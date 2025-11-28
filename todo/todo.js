@@ -1,6 +1,4 @@
-const { log } = require('console');
 const fs = require('fs');
-const { json } = require('stream/consumers');
 const filePath = './task.json'
 
 const loadTasks = () => {
